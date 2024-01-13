@@ -16,6 +16,10 @@ Welcome to the Ride Guides
 13. [Custom JavaScript in a Presenter](Custom JavaScript)
 14. [Ride Rendering Explained](Ride Rendering Explained)
 15. [Container Deployment](Container Deployment)
+16. [Diagnosing a 500](Diagnosing)
+17. [Logging](Logging)
+
+
 
 
 ### Install and Setup
