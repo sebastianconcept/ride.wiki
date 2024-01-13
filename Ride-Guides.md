@@ -19,7 +19,7 @@ Welcome to the Ride Guides
 
 
 ### Install and Setup
-How to install Ride and how a Ride-based application is basically setup via ENV VARS and .
+How to install Ride in a Smalltalk image and how a Ride-based application is basically setup via ENV VARS and how to start stop the application as a service running in the image.
 
 ### Routing
 This guide describes how to use the Declarative Router in Ride.
