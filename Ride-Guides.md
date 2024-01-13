@@ -3,19 +3,19 @@ Welcome to the Ride Guides
 ### Guides
 1. [Install and Setup](Install and Setup)
 2. [Routing](Routing)
-3. [API-only applications](API-only Applications)
+3. [API-only Applications](API-only Applications)
 4. [Persistence](Persistence)
 5. [Async Tasks](Async Tasks)
-6. [Ride Boilerplate](Boilerplate)
+6. [Ride Boilerplate](Ride Boilerplate)
 7. [Assets Map Explained](Assets Map)
 8. [Ride Startup Sequence](Ride Startup Sequence)
 9. [Error Handling](Error Handling)
-10. [Internationalization of a Ride Application](Internationalization)
-11. [Sending Emails from your Application](Email Sending)
+10. [Internationalization of a Ride Application](Internationalization of a Ride Application)
+11. [Sending Emails from your Ride Application](Sending Emails from your Ride Application)
 12. [Model-View-Presenter in Ride](MVP)
 13. [Custom JavaScript in a Presenter](Custom JavaScript)
 14. [Ride Rendering Explained](Ride Rendering Explained)
-15. [Container deployment](Container deployment)
+15. [Container Deployment](Container Deployment)
 
 
 ### Install and Setup
